@@ -1,0 +1,33 @@
+ALICE JOHNSON
+alice@email.com | (555) 123-4567
+
+SUMMARY
+Experienced Senior Python Developer with 7 years of backend development experience. 
+Proficient in building scalable systems and leading technical teams.
+
+EXPERIENCE
+Senior Backend Engineer, Tech Corp (2021–Present)
+- Designed and deployed Python microservices using FastAPI
+- Led a team of 3 junior developers
+- Optimized database queries, improving performance by 40%
+- Worked extensively with AWS (EC2, S3, RDS)
+
+Python Developer, StartupX (2018–2021)
+- Built REST APIs using Django
+- Managed PostgreSQL databases with complex queries
+- Implemented CI/CD pipelines with Docker
+- Mentored 2 junior developers
+
+Junior Developer, WebDev Inc (2016–2018)
+- Developed Python scripts for data processing
+- Assisted with API development
+
+EDUCATION
+B.S. in Computer Science, University of Tech (2016)
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, AWS, REST APIs, Docker, 
+Git, Linux, Data Structures, Algorithms, Machine Learning (basics)
+
+CERTIFICATIONS
+AWS Certified Solutions Architect (2021)

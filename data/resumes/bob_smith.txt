@@ -1,0 +1,24 @@
+BOB SMITH
+bob@email.com | (555) 987-6543
+
+SUMMARY
+Python developer with 3 years of experience in web development and scripting.
+
+EXPERIENCE
+Python Developer, WebAgency (2021–Present)
+- Developed Python scripts for automation
+- Maintained legacy Django applications
+- Worked with SQLite and MySQL databases
+
+Junior Developer, LocalTech (2020–2021)
+- Built simple web applications using Flask
+- Assisted with database design
+
+EDUCATION
+Self-taught, Coursera Python Certificate (2019)
+
+SKILLS
+Python, Flask, JavaScript, HTML/CSS, MySQL, Git, Web Development
+
+NOTES
+Very motivated to learn and grow. Eager to work on more challenging projects.

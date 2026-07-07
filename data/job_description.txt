@@ -1,0 +1,21 @@
+SENIOR PYTHON DEVELOPER
+
+About the Role:
+We're looking for a Senior Python Developer to join our team. You will build scalable backend systems and lead technical projects.
+
+Requirements:
+- 5+ years of Python development experience
+- Strong understanding of databases (SQL, PostgreSQL)
+- Experience with APIs (REST, GraphQL)
+- Knowledge of cloud platforms (AWS/GCP)
+- Good understanding of data structures and algorithms
+
+Nice to Have:
+- Machine learning experience
+- Docker/Kubernetes
+- Experience with FastAPI or Django
+
+Responsibilities:
+- Design and implement Python applications
+- Code review and mentoring
+- Participate in architecture decisions

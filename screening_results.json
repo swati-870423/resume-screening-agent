@@ -1,0 +1,28 @@
+[
+  {
+    "candidate": "Alice Johnson",
+    "score": 27,
+    "key_skills": [
+      "Python",
+      "Sql",
+      "Postgresql",
+      "Aws",
+      "Docker"
+    ],
+    "experience_years": 7,
+    "education": "See resume for details",
+    "reasoning": "Experience: 7 years. Matched skills: Python, Sql, Postgresql, Aws, Docker. Relevance to JD: 12%"
+  },
+  {
+    "candidate": "Bob Smith",
+    "score": 15,
+    "key_skills": [
+      "Python",
+      "Sql",
+      "Django"
+    ],
+    "experience_years": 3,
+    "education": "See resume for details",
+    "reasoning": "Experience: 3 years. Matched skills: Python, Sql, Django. Relevance to JD: 10%"
+  }
+]
